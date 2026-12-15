@@ -1,1 +1,1 @@
-# ReX-XAI: Explaining AI through Causality
+# ReX-XAI: Explaining AI through Actual Causality
